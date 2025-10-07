@@ -1,3 +1,4 @@
+
 nome = str(input('digite el nombre del articulo: '))
 ventas = float(input('digite la cantidad de ventas anuales del articulo: '))
 

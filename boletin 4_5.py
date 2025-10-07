@@ -1,5 +1,6 @@
 
 
+
 num = float(input('digite el numero del DNI: '))
 numDNI =num%23
 if numDNI==0:

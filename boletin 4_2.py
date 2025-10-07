@@ -1,4 +1,5 @@
 
+
 def calcularArea():
     print("que figura elijes")
     print("1. cadrado")

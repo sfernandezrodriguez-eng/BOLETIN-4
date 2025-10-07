@@ -1,3 +1,4 @@
+
 numero = int(input('digite el nombre del articulo: '))
 if numero > 0 and numero < 10:
     if numero == 1:
