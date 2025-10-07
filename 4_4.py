@@ -32,9 +32,9 @@ if numero >= 10 and numero < 20:
    if numero == 15:
        print("quince")
    if numero >= 16:
-        print('dieci')
+        name=('dieci')
         if numero == 16:
-            print('seis')
+            print(name +'seis')
         if numero == 17:
             print('siete')
         if numero == 18:
@@ -187,7 +187,7 @@ if numero >= 80 and numero < 90:
         print('y ocho')
     if numero == 89:
         print('y nueve')
-if numero >= 90 and numero <= 100:
+if numero >= 90 and numero < 100:
     print('noventa')
     if numero ==91:
         print('y uno')
