@@ -4,7 +4,7 @@
 def crearMenu():
     print("1.calcular cuadrado")
     print("2.calcular triangulo")
-    print("3.calcular cirdulo")
+    print("3.calcular circulo")
     print("4.salir")
     print("elixa opcion")
 

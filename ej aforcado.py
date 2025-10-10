@@ -1,0 +1,1 @@
+num = str(input('Bienvenido al ahorcado, tienes 3 vidas y la palabra es:_______ '))

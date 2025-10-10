@@ -1,5 +1,6 @@
 
 
+
 i = float(input('digite um numero: '))
 
 
